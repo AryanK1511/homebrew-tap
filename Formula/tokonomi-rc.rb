@@ -1,29 +1,29 @@
 class TokonomiRc < Formula
   desc "Self-hosted dashboard for AI coding activity"
   homepage "https://github.com/AryanK1511/tokonomi"
-  version "0.1.0-rc.5"
+  version "0.1.0-rc.6"
   license "MIT"
   conflicts_with "aryank1511/tap/tokonomi", because: "both install the tokonomi command"
 
   on_macos do
     on_arm do
-      url "https://github.com/AryanK1511/tokonomi/releases/download/v0.1.0-rc.5/tokonomi-macos-arm64.tar.gz"
-      sha256 "4e1f900c6db61285dbe1e5915ec9413f12c9be2a8d137d31fee7b9bbf493e523"
+      url "https://github.com/AryanK1511/tokonomi/releases/download/v0.1.0-rc.6/tokonomi-macos-arm64.tar.gz"
+      sha256 "477b1dbb9f322c480b457263c079c328466a648c457244a017b2c848eac02094"
     end
     on_intel do
-      url "https://github.com/AryanK1511/tokonomi/releases/download/v0.1.0-rc.5/tokonomi-macos-x64.tar.gz"
-      sha256 "c19851492e1088da999a9baa1708de87bdeca5a47e885f5b7dc6dd91b4c84a03"
+      url "https://github.com/AryanK1511/tokonomi/releases/download/v0.1.0-rc.6/tokonomi-macos-x64.tar.gz"
+      sha256 "dda0a99fdef68601589508949b88bddcf9a4e714b64c7f157c555116241e9f48"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AryanK1511/tokonomi/releases/download/v0.1.0-rc.5/tokonomi-linux-arm64.tar.gz"
-      sha256 "1c488860d858881b9d60438c4038189e21ee0a409c2af315434d0fbf01ee947c"
+      url "https://github.com/AryanK1511/tokonomi/releases/download/v0.1.0-rc.6/tokonomi-linux-arm64.tar.gz"
+      sha256 "80dd7adbeed80f79480792b598fd62395bd752b67a5abee9cdcf822faa159360"
     end
     on_intel do
-      url "https://github.com/AryanK1511/tokonomi/releases/download/v0.1.0-rc.5/tokonomi-linux-x64.tar.gz"
-      sha256 "a462d6a0aedac36094a8539014de2c3a7378e5acd063b54797d981c3db83c22c"
+      url "https://github.com/AryanK1511/tokonomi/releases/download/v0.1.0-rc.6/tokonomi-linux-x64.tar.gz"
+      sha256 "afd0285b5e8c87500e5403b128827d8b52d679d9a7dfc667de0d89203a51349b"
     end
   end
 
